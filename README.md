@@ -1,4 +1,4 @@
-This repository contains analysis code for the single cell RNA-seq project carried out by researchers at the Sara G.M. Piccirillo, UNM and Berto Lab, MUSC
+This repository contains analysis code for the single cell RNA-seq project carried out by researchers at [Jiang Lab, MUSC] (https://medicine.musc.edu/departments/pharmacology-and-immunology/research/laboratories/jiang-lab) and [Berto Lab, MUSC](https://bertolab.org/)
 
 Characterization of Oral-to-Blood Microbial DNA Translocation in Chronic Cocaine Use Disorder
 
