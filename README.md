@@ -26,8 +26,8 @@ Here a webapp to analyze the data:
 
 | directory | contents | code |
 | --------- | -------- | -------- |
-| [`Clustering`](Clustering/) | Code and Output data of the initial clustering and integration. | 01_Seurat_Clustering.R \ 02_Doubletting.R \ 03_CellCycleScoring.R \ 04_FindMarkers.R |
-| [`Labelling`](Relabel/) | Code and Output data of the Final Labelling | 05_Relabel.R|
+| [`Initial Clustering`](Clustering/) | Code and Output data of the initial clustering and integration. | 01_Seurat_Clustering.R \ 02_Doubletting.R \ 03_CellCycleScoring.R \ 04_FindMarkers.R |
+| [`Relabel`](Relabel/) | Code and Output data of the Final Labelling | 05_Relabel.R|
 | [`DGE`](DGE/) | Output data of the DGE analyses. |  06_DGE&GO.R \ 06a_WholeDGE&GO.R |
 | [`Downstream Analysis`](Downstream/) | Some of downstream analysis performed, AUGUR,Cellchat and scProportionTest | 09_AUGUR.R \ 10_CellChat.R \ 11_Figures.R \ 12_scProportionTest.R |
 
